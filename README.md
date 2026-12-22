@@ -1,5 +1,7 @@
 # i18ngap
 
+![i18ngap: Broken translations, before your users see them](docs/cover.svg)
+
 **The Polish shop shows "{{name}}" to customers, and "5 items" has no Polish form at all. i18ngap compares your translation files and finds such gaps before users do.**
 
 [Русская версия](README.ru.md)
@@ -87,6 +89,21 @@ Without `--todo` the new text is empty. Both kinds are still reported as missing
 It was tried on the public translation files of Mastodon, Excalidraw, Django and Flutter Gallery, and `address` also on those of Grafana, Immich, Element, Jellyfin, Bitwarden and Habitica; the false alarms found there were fixed or are listed above.
 
 **Related:** [i18n-check](https://github.com/lingualdev/i18n-check) also reads YAML and finds unused keys in code. [i18next-cli](https://github.com/i18next/i18next-cli) extracts keys for i18next. [i18n-tasks](https://github.com/glebm/i18n-tasks) is the tool for Ruby.
+
+<!-- family -->
+## More tools
+
+Small, no dependencies, one job each.
+
+| | |
+| :- | :- |
+| **Saving tokens** | [bigreads](https://github.com/cacawaca/bigreads) · [cachebreak](https://github.com/cacawaca/cachebreak) · [codeskim](https://github.com/cacawaca/codeskim) · [ctxbill](https://github.com/cacawaca/ctxbill) · [jsonslim](https://github.com/cacawaca/jsonslim) · [schemabrief](https://github.com/cacawaca/schemabrief) |
+| **Design** | [a11ypeek](https://github.com/cacawaca/a11ypeek) · [contrastfix](https://github.com/cacawaca/contrastfix) · [darkgap](https://github.com/cacawaca/darkgap) · [design-direction](https://github.com/cacawaca/design-direction) · [huekit](https://github.com/cacawaca/huekit) · [offgrid](https://github.com/cacawaca/offgrid) · [sloplook](https://github.com/cacawaca/sloplook) · [spriteproof](https://github.com/cacawaca/spriteproof) |
+| **Safety** | [hiddenink](https://github.com/cacawaca/hiddenink) · [redactpipe](https://github.com/cacawaca/redactpipe) · [skillguard](https://github.com/cacawaca/skillguard) · [staylane](https://github.com/cacawaca/staylane) |
+| **Code and agents** | [agentsync](https://github.com/cacawaca/agentsync) · [diffdesk](https://github.com/cacawaca/diffdesk) · [envgap](https://github.com/cacawaca/envgap) · [ghostimport](https://github.com/cacawaca/ghostimport) · [handoff](https://github.com/cacawaca/handoff) · [lazyscan](https://github.com/cacawaca/lazyscan) · [realapi](https://github.com/cacawaca/realapi) · [truexit](https://github.com/cacawaca/truexit) · [winwise](https://github.com/cacawaca/winwise) |
+| **Building AI apps** | [anytoken](https://github.com/cacawaca/anytoken) · [fakellm](https://github.com/cacawaca/fakellm) · [jsonmend](https://github.com/cacawaca/jsonmend) · [mcpcheck](https://github.com/cacawaca/mcpcheck) · [mdchunk](https://github.com/cacawaca/mdchunk) · [minieval](https://github.com/cacawaca/minieval) · [sturdyfetch](https://github.com/cacawaca/sturdyfetch) |
+| **Text and data** | [csvpeek](https://github.com/cacawaca/csvpeek) · [deslop](https://github.com/cacawaca/deslop) · [keepaccents](https://github.com/cacawaca/keepaccents) · [readmeproof](https://github.com/cacawaca/readmeproof) · [texttraps](https://github.com/cacawaca/texttraps) · [srtcheck](https://github.com/cacawaca/srtcheck) |
+<!-- /family -->
 
 ## License
 

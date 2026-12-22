@@ -1,5 +1,7 @@
 # i18ngap
 
+![i18ngap: сломанные переводы раньше пользователей](docs/cover.svg)
+
 **Польский покупатель видит в письме «{{name}}», а для «5 товаров» в переводе вообще нет формы. i18ngap сравнивает файлы переводов и находит такие дыры раньше пользователей.**
 
 [English version](README.md)
@@ -89,5 +91,20 @@ npx github:cacawaca/i18ngap --write-missing --todo   # дописать недо
 Инструмент опробован на открытых переводах Mastodon, Excalidraw, Django и Flutter Gallery, а правило `address` ещё и на переводах Grafana, Immich, Element, Jellyfin, Bitwarden и Habitica. Найденные там ложные срабатывания исправлены или описаны выше.
 
 **Похожие инструменты:** [i18n-check](https://github.com/lingualdev/i18n-check) читает ещё и YAML и находит неиспользуемые ключи в коде. [i18next-cli](https://github.com/i18next/i18next-cli) собирает ключи для i18next. [i18n-tasks](https://github.com/glebm/i18n-tasks) сделан для Ruby.
+
+<!-- family -->
+## Другие инструменты
+
+Маленькие, без зависимостей, каждый делает одно дело.
+
+| | |
+| :- | :- |
+| **Экономия токенов** | [bigreads](https://github.com/cacawaca/bigreads) · [cachebreak](https://github.com/cacawaca/cachebreak) · [codeskim](https://github.com/cacawaca/codeskim) · [ctxbill](https://github.com/cacawaca/ctxbill) · [jsonslim](https://github.com/cacawaca/jsonslim) · [schemabrief](https://github.com/cacawaca/schemabrief) |
+| **Дизайн** | [a11ypeek](https://github.com/cacawaca/a11ypeek) · [contrastfix](https://github.com/cacawaca/contrastfix) · [darkgap](https://github.com/cacawaca/darkgap) · [design-direction](https://github.com/cacawaca/design-direction) · [huekit](https://github.com/cacawaca/huekit) · [offgrid](https://github.com/cacawaca/offgrid) · [sloplook](https://github.com/cacawaca/sloplook) · [spriteproof](https://github.com/cacawaca/spriteproof) |
+| **Безопасность** | [hiddenink](https://github.com/cacawaca/hiddenink) · [redactpipe](https://github.com/cacawaca/redactpipe) · [skillguard](https://github.com/cacawaca/skillguard) · [staylane](https://github.com/cacawaca/staylane) |
+| **Код и агенты** | [agentsync](https://github.com/cacawaca/agentsync) · [diffdesk](https://github.com/cacawaca/diffdesk) · [envgap](https://github.com/cacawaca/envgap) · [ghostimport](https://github.com/cacawaca/ghostimport) · [handoff](https://github.com/cacawaca/handoff) · [lazyscan](https://github.com/cacawaca/lazyscan) · [realapi](https://github.com/cacawaca/realapi) · [truexit](https://github.com/cacawaca/truexit) · [winwise](https://github.com/cacawaca/winwise) |
+| **Разработка ИИ-приложений** | [anytoken](https://github.com/cacawaca/anytoken) · [fakellm](https://github.com/cacawaca/fakellm) · [jsonmend](https://github.com/cacawaca/jsonmend) · [mcpcheck](https://github.com/cacawaca/mcpcheck) · [mdchunk](https://github.com/cacawaca/mdchunk) · [minieval](https://github.com/cacawaca/minieval) · [sturdyfetch](https://github.com/cacawaca/sturdyfetch) |
+| **Тексты и данные** | [csvpeek](https://github.com/cacawaca/csvpeek) · [deslop](https://github.com/cacawaca/deslop) · [keepaccents](https://github.com/cacawaca/keepaccents) · [readmeproof](https://github.com/cacawaca/readmeproof) · [texttraps](https://github.com/cacawaca/texttraps) · [srtcheck](https://github.com/cacawaca/srtcheck) |
+<!-- /family -->
 
 Лицензия: MIT
