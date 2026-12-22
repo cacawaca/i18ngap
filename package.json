@@ -1,0 +1,38 @@
+{
+  "name": "i18ngap",
+  "version": "0.1.0",
+  "description": "Compares translation files (JSON, ARB, .properties, .po): missing keys, broken placeholders and ICU messages, plural forms the language needs, untranslated text.",
+  "type": "module",
+  "bin": {
+    "i18ngap": "bin/i18ngap.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "i18n",
+    "l10n",
+    "localization",
+    "translation",
+    "icu",
+    "plural",
+    "gettext",
+    "i18next",
+    "flutter",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/i18ngap.git"
+  }
+}
